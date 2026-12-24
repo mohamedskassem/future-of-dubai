@@ -1,0 +1,740 @@
+{
+ "source": "OpenStreetMap contributors, ODbL",
+ "note": "opens: null means operating today. Two of the 14 Blue Line stations are not yet mapped in OpenStreetMap.",
+ "stations": [
+  {
+   "id": "burj-khalifa-dubai-mall",
+   "en": "Burj Khalifa / Dubai Mall",
+   "ar": "دبي مول / برج خليفة",
+   "lon": 55.2695451,
+   "lat": 25.2014367,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "emirates-towers",
+   "en": "Emirates Towers",
+   "ar": "أبراج الإمارات",
+   "lon": 55.279881,
+   "lat": 25.217231,
+   "opens": null,
+   "entrances": [
+    [
+     55.2793034,
+     25.2161878
+    ]
+   ]
+  },
+  {
+   "id": "airport-terminal-3",
+   "en": "Airport Terminal 3",
+   "ar": "المطار - مبنى رقم 3",
+   "lon": 55.3594972,
+   "lat": 25.245027,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "business-bay",
+   "en": "Business Bay",
+   "ar": "الخليج التجاري",
+   "lon": 55.2603981,
+   "lat": 25.1913122,
+   "opens": null,
+   "entrances": [
+    [
+     55.2601543,
+     25.1909054
+    ]
+   ]
+  },
+  {
+   "id": "al-furjan",
+   "en": "Al Furjan",
+   "ar": "الفرجان",
+   "lon": 55.1522307,
+   "lat": 25.0304736,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "discovery-gardens",
+   "en": "Discovery Gardens",
+   "ar": "ديسكفدي جاردنز",
+   "lon": 55.1454134,
+   "lat": 25.0352571,
+   "opens": null,
+   "entrances": [
+    [
+     55.1455638,
+     25.035406
+    ]
+   ]
+  },
+  {
+   "id": "e-and",
+   "en": "e&",
+   "ar": "إي آند",
+   "lon": 55.4012781,
+   "lat": 25.2547338,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "al-nahda",
+   "en": "Al Nahda",
+   "ar": "النهدة",
+   "lon": 55.3694757,
+   "lat": 25.2732083,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "stadium",
+   "en": "Stadium",
+   "ar": "الاستاد",
+   "lon": 55.361466,
+   "lat": 25.27791,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "abu-hail",
+   "en": "Abu Hail",
+   "ar": "أبو هيل",
+   "lon": 55.3464499,
+   "lat": 25.2754161,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "al-qiyadah",
+   "en": "Al Qiyadah",
+   "ar": "القيادة",
+   "lon": 55.3526309,
+   "lat": 25.2775853,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "abu-baker-al-siddique",
+   "en": "Abu Baker Al Siddique",
+   "ar": "أبو بكر الصديق",
+   "lon": 55.3327545,
+   "lat": 25.2708929,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "union",
+   "en": "Union",
+   "ar": "الاتحاد",
+   "lon": 55.3137508,
+   "lat": 25.2661816,
+   "opens": null,
+   "entrances": [
+    [
+     55.3144957,
+     25.2663791
+    ],
+    [
+     55.3130488,
+     25.2660429
+    ]
+   ]
+  },
+  {
+   "id": "salah-al-din",
+   "en": "Salah Al Din",
+   "ar": "صلاح الدين",
+   "lon": 55.3208284,
+   "lat": 25.2703152,
+   "opens": null,
+   "entrances": [
+    [
+     55.321266,
+     25.2701647
+    ],
+    [
+     55.3205069,
+     25.2704887
+    ],
+    [
+     55.3206679,
+     25.2701673
+    ]
+   ]
+  },
+  {
+   "id": "baniyas-square",
+   "en": "Baniyas Square",
+   "ar": "بني ياس",
+   "lon": 55.3076094,
+   "lat": 25.2691743,
+   "opens": null,
+   "entrances": [
+    [
+     55.3072384,
+     25.2690255
+    ]
+   ]
+  },
+  {
+   "id": "gold-souq",
+   "en": "Gold Souq",
+   "ar": "سوق الذهب",
+   "lon": 55.3016752,
+   "lat": 25.2761408,
+   "opens": null,
+   "entrances": [
+    [
+     55.302051,
+     25.2765093
+    ],
+    [
+     55.3012626,
+     25.2758372
+    ],
+    [
+     55.301064,
+     25.2760631
+    ]
+   ]
+  },
+  {
+   "id": "al-ras",
+   "en": "Al Ras",
+   "ar": "الرأس",
+   "lon": 55.2936231,
+   "lat": 25.2687742,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "al-ghubaiba",
+   "en": "Al Ghubaiba",
+   "ar": "الغبيبة",
+   "lon": 55.2889404,
+   "lat": 25.2650351,
+   "opens": null,
+   "entrances": [
+    [
+     55.2889243,
+     25.264463
+    ]
+   ]
+  },
+  {
+   "id": "sharaf-dg",
+   "en": "Sharaf DG",
+   "ar": "شرف دي جي",
+   "lon": 55.2974781,
+   "lat": 25.2582139,
+   "opens": null,
+   "entrances": [
+    [
+     55.2973655,
+     25.2577432
+    ],
+    [
+     55.297001,
+     25.2579524
+    ],
+    [
+     55.2979611,
+     25.2585255
+    ],
+    [
+     55.2976941,
+     25.2586812
+    ]
+   ]
+  },
+  {
+   "id": "burjuman",
+   "en": "BurJuman",
+   "ar": "برجمان",
+   "lon": 55.303941,
+   "lat": 25.25499,
+   "opens": null,
+   "entrances": [
+    [
+     55.3037029,
+     25.2547148
+    ],
+    [
+     55.3045071,
+     25.2542838
+    ],
+    [
+     55.3048684,
+     25.2549457
+    ],
+    [
+     55.304085,
+     25.2553412
+    ]
+   ]
+  },
+  {
+   "id": "oud-metha",
+   "en": "Oud Metha",
+   "ar": "عود ميثاء",
+   "lon": 55.3158939,
+   "lat": 25.2439301,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "dubai-healthcare-city",
+   "en": "Dubai Healthcare City",
+   "ar": "مدينة دبي الطبية",
+   "lon": 55.322619,
+   "lat": 25.2309528,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "al-jadaf",
+   "en": "Al Jadaf",
+   "ar": "الجداف",
+   "lon": 55.3337479,
+   "lat": 25.2249103,
+   "opens": null,
+   "entrances": [
+    [
+     55.3337089,
+     25.2243727
+    ],
+    [
+     55.3343144,
+     25.2247995
+    ]
+   ]
+  },
+  {
+   "id": "creek",
+   "en": "Creek",
+   "ar": "الخور",
+   "lon": 55.3390384,
+   "lat": 25.2188806,
+   "opens": null,
+   "entrances": [
+    [
+     55.3389953,
+     25.2183118
+    ],
+    [
+     55.3395421,
+     25.2186551
+    ]
+   ]
+  },
+  {
+   "id": "al-qusais",
+   "en": "Al Qusais",
+   "ar": "القصيص",
+   "lon": 55.3872735,
+   "lat": 25.2627427,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "dubai-airport-free-zone",
+   "en": "Dubai Airport Free Zone",
+   "ar": "المنطقة الحرة بمطار دبي",
+   "lon": 55.3751502,
+   "lat": 25.2698284,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "danube",
+   "en": "Danube",
+   "ar": "دانوب",
+   "lon": 55.0957087,
+   "lat": 25.0012905,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "life-pharmacy",
+   "en": "Life Pharmacy",
+   "ar": "صيدلية لايف",
+   "lon": 55.0910742,
+   "lat": 24.9775987,
+   "opens": null,
+   "entrances": [
+    [
+     55.0898904,
+     24.9779977
+    ],
+    [
+     55.0911389,
+     24.9772398
+    ]
+   ]
+  },
+  {
+   "id": "centrepoint",
+   "en": "Centrepoint",
+   "ar": "سنتربوينت",
+   "lon": 55.3911232,
+   "lat": 25.2303111,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "energy",
+   "en": "Energy",
+   "ar": "الطاقة",
+   "lon": 55.1012953,
+   "lat": 25.0263116,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "ibn-battuta",
+   "en": "Ibn Battuta",
+   "ar": "ابن بطوطة",
+   "lon": 55.1174939,
+   "lat": 25.0466788,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "sobha-realty",
+   "en": "Sobha Realty",
+   "ar": "شوبا العقارية",
+   "lon": 55.1475417,
+   "lat": 25.0799429,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "al-fardan-exchange",
+   "en": "Al Fardan Exchange",
+   "ar": "الفردان للصرافة",
+   "lon": 55.1581735,
+   "lat": 25.0889162,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "dubai-internet-city",
+   "en": "Dubai Internet City",
+   "ar": "مدينة دبي للإنترنت",
+   "lon": 55.1739012,
+   "lat": 25.1021654,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "insurancemarket",
+   "en": "InsuranceMarket",
+   "ar": "InsuranceMarket",
+   "lon": 55.1908862,
+   "lat": 25.1147739,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "mall-of-the-emirates",
+   "en": "Mall of the Emirates",
+   "ar": "مول الإمارات",
+   "lon": 55.2004469,
+   "lat": 25.1212029,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "equiti",
+   "en": "Equiti",
+   "ar": "إكويتي",
+   "lon": 55.2079196,
+   "lat": 25.1266839,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "garmin",
+   "en": "Garmin",
+   "ar": "جارمن",
+   "lon": 55.2285156,
+   "lat": 25.15563,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "financial-centre",
+   "en": "Financial Centre",
+   "ar": "المركز المالي",
+   "lon": 55.2755321,
+   "lat": 25.2108215,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "emirates",
+   "en": "Emirates",
+   "ar": "طيران الإمارات",
+   "lon": 55.36568,
+   "lat": 25.2410612,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "airport-terminal-1",
+   "en": "Airport Terminal 1",
+   "ar": "المطار - مبنى رقم 1",
+   "lon": 55.3523558,
+   "lat": 25.2484769,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "al-garhoud",
+   "en": "Al Garhoud",
+   "ar": "القرهود",
+   "lon": 55.3399801,
+   "lat": 25.2494824,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "al-rigga",
+   "en": "Al Rigga",
+   "ar": "الرقة",
+   "lon": 55.3238862,
+   "lat": 25.2633466,
+   "opens": null,
+   "entrances": [
+    [
+     55.3246037,
+     25.2627678
+    ],
+    [
+     55.3237514,
+     25.2636322
+    ],
+    [
+     55.32408,
+     25.263091
+    ]
+   ]
+  },
+  {
+   "id": "adcb",
+   "en": "ADCB",
+   "ar": "بنك أبوظبي التجاري",
+   "lon": 55.2981834,
+   "lat": 25.2445099,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "max",
+   "en": "max",
+   "ar": "ماكس",
+   "lon": 55.2921844,
+   "lat": 25.2335944,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "world-trade-centre",
+   "en": "World Trade Centre",
+   "ar": "المركز التجاري العالمي",
+   "lon": 55.2851186,
+   "lat": 25.2248353,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "deira-city-centre",
+   "en": "Deira City Centre",
+   "ar": "ديرة سيتي سنتر",
+   "lon": 55.3302605,
+   "lat": 25.2546811,
+   "opens": null,
+   "entrances": [
+    [
+     55.3307463,
+     25.2553855
+    ],
+    [
+     55.3304195,
+     25.253845
+    ],
+    [
+     55.3298404,
+     25.253977
+    ],
+    [
+     55.3297794,
+     25.254891
+    ],
+    [
+     55.3304028,
+     25.2540112
+    ],
+    [
+     55.3304908,
+     25.2541259
+    ],
+    [
+     55.3303702,
+     25.2535727
+    ],
+    [
+     55.3305168,
+     25.2539906
+    ]
+   ]
+  },
+  {
+   "id": "national-paints",
+   "en": "National Paints",
+   "ar": "دهانات ناشونال",
+   "lon": 55.1273617,
+   "lat": 25.0578769,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "the-gardens",
+   "en": "The Gardens",
+   "ar": "الحدائق",
+   "lon": 55.1350461,
+   "lat": 25.0435023,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "dmcc",
+   "en": "DMCC",
+   "ar": "مركز دبي للسلع المتعددة",
+   "lon": 55.1387113,
+   "lat": 25.0708766,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "jumeirah-golf-estates",
+   "en": "Jumeirah Golf Estates",
+   "ar": "عقارات جميرا للجولف",
+   "lon": 55.1633352,
+   "lat": 25.0177925,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "dubai-investment-park",
+   "en": "Dubai Investment Park",
+   "ar": "مجمع دبي للاستثمار",
+   "lon": 55.1556654,
+   "lat": 25.0052466,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "expo-city-dubai",
+   "en": "Expo City Dubai",
+   "ar": "مدينة اكسبو دبي",
+   "lon": 55.1460846,
+   "lat": 24.9634934,
+   "opens": null,
+   "entrances": []
+  },
+  {
+   "id": "city-centre-mirdif",
+   "en": "City Centre Mirdif",
+   "ar": "سيتي سنتر مردف",
+   "lon": 55.409708,
+   "lat": 25.2134155,
+   "opens": 2029,
+   "entrances": []
+  },
+  {
+   "id": "al-warqaa",
+   "en": "Al Warqa'a",
+   "ar": "الورقاء",
+   "lon": 55.4094189,
+   "lat": 25.1890575,
+   "opens": 2029,
+   "entrances": []
+  },
+  {
+   "id": "dragon-mart",
+   "en": "Dragon Mart",
+   "ar": "دراغون مارت",
+   "lon": 55.4108238,
+   "lat": 25.1756849,
+   "opens": 2029,
+   "entrances": []
+  },
+  {
+   "id": "international-city-1",
+   "en": "International City 1",
+   "ar": "المدينة العالمية 1",
+   "lon": 55.4108605,
+   "lat": 25.1619409,
+   "opens": 2029,
+   "entrances": []
+  },
+  {
+   "id": "international-city-2",
+   "en": "International City 2",
+   "ar": "المدينة العالمية 2",
+   "lon": 55.400315,
+   "lat": 25.1384426,
+   "opens": 2029,
+   "entrances": []
+  },
+  {
+   "id": "dubai-silicon-oasis",
+   "en": "Dubai Silicon Oasis",
+   "ar": "واحة دبي السيليكون",
+   "lon": 55.3887768,
+   "lat": 25.1202857,
+   "opens": 2029,
+   "entrances": []
+  },
+  {
+   "id": "academic-city",
+   "en": "Academic City",
+   "ar": "مدينة الأكاديمية",
+   "lon": 55.4007515,
+   "lat": 25.1089588,
+   "opens": 2029,
+   "entrances": []
+  },
+  {
+   "id": "auto-market",
+   "en": "Auto Market",
+   "ar": "سوق السيارات",
+   "lon": 55.3697044,
+   "lat": 25.1759435,
+   "opens": 2029,
+   "entrances": []
+  },
+  {
+   "id": "emaar-properties",
+   "en": "Emaar Properties",
+   "ar": "إعمار العقارية",
+   "lon": 55.3593284,
+   "lat": 25.1909908,
+   "opens": 2029,
+   "entrances": []
+  },
+  {
+   "id": "dubai-festival-city",
+   "en": "Dubai Festival City",
+   "ar": "دبي فيستيفال سيتي",
+   "lon": 55.3534339,
+   "lat": 25.2090063,
+   "opens": 2029,
+   "entrances": []
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env.local
+.venv/
+__pycache__/
+.DS_Store
+dist-rig/
+dist-studio/
+# The single file is a build product, sent on its own.
+future-of-dubai.html
+# Early strategy notes, kept out of the hosted repository.
+docs/

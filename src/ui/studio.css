@@ -1,0 +1,16 @@
+.veil.studio { text-align: start; }
+.studio form, .pick { display: grid; gap: 14px; width: min(520px, calc(100vw - 48px)); justify-items: start; }
+.studio h1 { margin: 0; font-size: 42px; line-height: 1.1; font-weight: 600; }
+.studio label { font-weight: 500; margin-top: 10px; }
+.studio input { width: 100%; min-height: 52px; padding: 0 16px; font: inherit; color: var(--ground); background: var(--cotton); border: 0; border-radius: 4px; user-select: text; -webkit-user-select: text; }
+.studio .s { font-size: 15px; color: var(--soft); }
+.studio .bad { color: var(--gain); }
+.studio .bad:empty { display: none; }
+.studio button:disabled { opacity: .7; }
+.pick button { width: 100%; text-align: start; border-radius: 6px; padding: 18px 22px; display: grid; gap: 2px; }
+.pick button b { font-weight: 600; font-size: 21px; }
+.pick button span { font-weight: 300; }
+.pick #forget, .pick #back { background: none; color: var(--soft); padding: 8px 0; width: auto; font-weight: 300; text-decoration: underline; text-underline-offset: 4px; }
+.pick .save { background: var(--cotton); color: var(--ground); font-weight: 500; text-decoration: none; padding: 14px 24px; border-radius: 26px; }
+.pick progress { width: 100%; accent-color: var(--cotton); }
+.working { background: rgb(15 22 56 / .82); }

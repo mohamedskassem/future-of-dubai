@@ -1,0 +1,24 @@
+{
+  "name": "future-of-dubai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:rig": "vite build --mode rig",
+    "build:studio": "vite build --mode studio",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/readex-pro": "^5.3.1",
+    "mapbox-gl": "^3.37.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "maplibre-gl": "^6.23.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
