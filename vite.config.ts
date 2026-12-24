@@ -33,9 +33,12 @@ const rigWorker = (): Plugin => ({
   },
 });
 
-/** build: the site. build --mode rig: motion test with no basemap. build --mode studio: one file for Pixonal to open. */
+/**
+ * build: the site. build --mode rig: motion test with no basemap. build --mode studio: one file for Pixonal to open.
+ * build --mode locked: the site as one file, which tools/lock.mjs then encrypts behind a password.
+ */
 export default defineConfig(({ mode }) => {
-  const studio = mode === 'studio';
+  const studio = mode === 'studio' || mode === 'locked';
   return {
     base: './',
     publicDir: studio ? false : 'public',
@@ -45,7 +48,7 @@ export default defineConfig(({ mode }) => {
     build: {
       target: 'es2022',
       chunkSizeWarningLimit: 2500,
-      outDir: { rig: 'dist-rig', studio: 'dist-studio' }[mode] ?? 'dist',
+      outDir: { rig: 'dist-rig', studio: 'dist-studio', locked: 'dist-locked' }[mode] ?? 'dist',
       assetsInlineLimit: studio ? 1e8 : 4096,
       cssCodeSplit: !studio,
       rollupOptions: {

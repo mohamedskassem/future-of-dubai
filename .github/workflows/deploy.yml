@@ -1,5 +1,6 @@
 # Builds the site and publishes it with GitHub Pages on every push to main.
 # The Mapbox token comes from the repository secret MAPBOX_PUBLIC_TOKEN and is never stored in the repository.
+# An optional secret, SITE_PASSWORD, puts the published site behind a password.
 name: Deploy to GitHub Pages
 
 on:
@@ -33,10 +34,19 @@ jobs:
         run: |
           if [ -z "$TOKEN" ]; then echo "::warning::No MAPBOX_PUBLIC_TOKEN secret is set, so the published page will not draw its maps. See the README."; fi
           case "$TOKEN" in sk.*) echo "::error::MAPBOX_PUBLIC_TOKEN is a secret token (sk.). Use a public one (pk.)."; exit 1;; esac
+      # With a SITE_PASSWORD secret the site is published encrypted, behind a page that asks for that password.
       - name: Build
         env:
           VITE_MAPBOX_TOKEN: ${{ secrets.MAPBOX_PUBLIC_TOKEN }}
-        run: npm run build
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+        run: |
+          if [ -n "$SITE_PASSWORD" ]; then
+            echo "::notice::Publishing behind a password."
+            npm run build:locked
+          else
+            echo "::notice::No SITE_PASSWORD secret is set, so the site is published open to anyone with the address."
+            npm run build
+          fi
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

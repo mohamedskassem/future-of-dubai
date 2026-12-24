@@ -8,7 +8,8 @@
     "build:rig": "vite build --mode rig",
     "build:studio": "vite build --mode studio",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "build:locked": "tsc --noEmit && vite build --mode locked && node tools/lock.mjs"
   },
   "dependencies": {
     "@fontsource/readex-pro": "^5.3.1",

@@ -292,7 +292,7 @@ export class Overlays {
   frame(dt: number) {
     for (const l of this.layers) {
       const goal = (this.want.get(l.group) ?? 0) * (l.from != null && l.from > this.stage ? 0 : 1), now = this.shown.get(l.id) ?? 0;
-      const next = Math.abs(goal - now) < 0.004 ? goal : now + Math.sign(goal - now) * Math.min(Math.abs(goal - now), dt * 1.8);
+      const next = Math.abs(goal - now) < 0.004 ? goal : Math.max(0, Math.min(1, now + Math.sign(goal - now) * Math.min(Math.abs(goal - now), Math.max(0, dt) * 1.8)));
       this.shown.set(l.id, next);
       if (this.applied.get(l.id) === next) continue;
       this.applied.set(l.id, next);

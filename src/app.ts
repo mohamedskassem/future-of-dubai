@@ -69,7 +69,8 @@ export async function begin(make: MakeMap, lit: boolean) {
   tour.start(c, Math.min(Math.max(1, Number(step) || 1), CHAPTERS[c]!.beats.length) - 1);
   let last = performance.now();
   const frame = (now: number) => {
-    const dt = Math.min(0.05, (now - last) / 1000);
+    // The first frame can carry a time from before the loop started, which must not run things backwards.
+    const dt = Math.max(0, Math.min(0.05, (now - last) / 1000));
     last = now;
     tour.frame(dt);
     director.update(dt);

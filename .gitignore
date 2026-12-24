@@ -6,6 +6,7 @@ __pycache__/
 .DS_Store
 dist-rig/
 dist-studio/
+dist-locked/
 # The single file is a build product, sent on its own.
 future-of-dubai.html
 # Early strategy notes, kept out of the hosted repository.

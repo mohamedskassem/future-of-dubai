@@ -32,6 +32,14 @@ npm run dev
 
 The token is read at build time and is never stored in the repository. Without it the build still publishes, and the page says the maps need a token. Never use a secret token (`sk.`): the workflow refuses one.
 
+### A password on the site
+
+GitHub Pages sites are public. To keep this one to people you choose, add a second repository secret named `SITE_PASSWORD` and run the workflow again. The site is then published as a small page that asks for the password and one encrypted file, which only that password can open. Removing the secret and running the workflow publishes it open again.
+
+- It is one shared password, not accounts. Change it by changing the secret and running the workflow; everyone is then asked again.
+- Use a phrase of four or more words. The encrypted file is public, so a short or common password could be found by trying many. Fewer than 10 characters is refused.
+- It protects the published site: the pages, the data and the Mapbox token. It does not hide this repository. While the repository is public, its code and data can be read on GitHub by anyone. Keeping those private as well takes a private repository, which GitHub Pages only serves on a paid plan.
+
 ## How it works for a visitor
 
 There are two ways to read it, and a switch at the top moves between them at any time.
@@ -71,6 +79,7 @@ Links open a step directly: `?mode=projects` opens the list of projects, `?at=bl
 | `src/ui/` | Words beside the map, timeline, charts, styles |
 | `src/i18n/` | English and Arabic strings, with identical keys |
 | `src/audit/` | Read-only audit of the five styles |
+| `tools/lock.mjs` | Encrypts the one-file build behind a password for publishing |
 | `tools/build-city.py`, `tools/areas.py` | Build `public/data/city.json` from open data, including community outlines |
 | `src/brand/rta-logo.png` | RTA's logo as published on rta.ae, low resolution. Replace with approved artwork |
 | `rig.html` | Test rig with no basemap, for layout and motion only. Never part of the site |
