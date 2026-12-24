@@ -27,6 +27,10 @@ async function problem(t: string): Promise<string> {
     if (status === 401) return 'Mapbox doesn’t recognise this token.';
     if (status !== 200) return `This token can’t open the ${year} style (error ${status}). Use a token from the pixonal account with the styles:read scope and no URL restriction.`;
   }
+  // A token can open a style and still be refused its map tiles, which leaves the map empty.
+  let tiles = 0;
+  try { tiles = (await fetch(`https://api.mapbox.com/v4/mapbox.mapbox-streets-v8.json?secure&access_token=${encodeURIComponent(t)}`)).status; } catch { /* status stays 0 */ }
+  if (tiles !== 200) return 'This token opens the styles but Mapbox refuses it the map tiles. Create a public token with every default public scope left ticked: styles:tiles is the one that is missing.';
   return '';
 }
 

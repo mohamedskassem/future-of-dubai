@@ -27,7 +27,7 @@ npm run dev
 `.github/workflows/deploy.yml` builds the site and publishes it on every push to `main`. It needs three things set once on GitHub and Mapbox:
 
 1. **Pages.** In the repository: Settings, Pages, and set the source to **GitHub Actions**. On a free GitHub plan the repository has to be public for this.
-2. **A token for the site.** In the pixonal Mapbox account, create a new **public** token (default public scopes) and restrict it to the site's address, for example `https://your-name.github.io`. The browser sends Mapbox only that first part of the address, so leave the repository name off. A restricted token can't be used from anywhere else, which is what makes it safe to ship in a public page.
+2. **A token for the site.** In the pixonal Mapbox account, create a new **public** token, leave every default public scope ticked (without `styles:tiles` the styles open but Mapbox refuses the map tiles and the page stays empty), and restrict it to the site's address, for example `https://your-name.github.io`. The browser sends Mapbox only that first part of the address, so leave the repository name off. A restricted token can't be used from anywhere else, which is what makes it safe to ship in a public page.
 3. **The secret.** In the repository: Settings, Secrets and variables, Actions, and add a repository secret named `MAPBOX_PUBLIC_TOKEN` holding that token. Then run the workflow again from the Actions tab.
 
 The token is read at build time and is never stored in the repository. Without it the build still publishes, and the page says the maps need a token. Never use a secret token (`sk.`): the workflow refuses one.
